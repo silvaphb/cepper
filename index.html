@@ -18,8 +18,10 @@
 
         <div class="search-box">
 
-            <input class="cep-input" type="text" id="cep" placeholder="Digite o CEP">
-            <button class="search-button" id="searchButton" onclick="submitForm(event)">Buscar</button>
+            <form action="" onsubmit="submitForm(event); return false;">
+                <input class="cep-input" type="text" id="cep" placeholder="Digite o CEP">
+                <button class="search-button" id="searchButton" type="submit">Buscar</button>
+            </form>
 
         </div>
 

@@ -1,7 +1,6 @@
 api = axios.create({
     baseURL:  'https://viacep.com.br/ws/',
-    timeout: 1000,
-    headers: {'X-Custom-Header': 'foobar'}
+    timeout: 1000
 });
 
 function getAddressByCep(cep) {
@@ -31,7 +30,7 @@ function submitForm(event) {
             document.getElementById('estadoText').textContent = state;
 
             document.getElementById('resultBox').style.display = 'block';
-
+            document.getElementById('messageBox').style.display = 'none';
         })
         .catch(error => {
             console.error('Error fetching address:', error);
