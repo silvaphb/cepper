@@ -161,3 +161,25 @@
     border-radius: 4px;
     display: none;
 }
+
+footer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    bottom: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: #ffffff;
+}
+
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 2px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
